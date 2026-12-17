@@ -1,12 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:intl/date_symbol_data_local.dart';
-import 'package:kampusku/app.dart';
+import 'package:kampusku/main.dart';
 
 void main() {
-  testWidgets('Beranda KampusKu menampilkan judul dan mata kuliah', (
-    tester,
-  ) async {
-    await initializeDateFormatting('id_ID');
+  testWidgets('Beranda KampusKu menampilkan judul dan mata kuliah', (tester) async {
     await tester.pumpWidget(const KampusKuApp());
 
     expect(find.text('KampusKu'), findsOneWidget);
